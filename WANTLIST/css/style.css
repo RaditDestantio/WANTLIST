@@ -1,0 +1,1265 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.login-brand {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-brand h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #172554;
+    letter-spacing: 1px;
+}
+
+.login-brand h2 span {
+    color: #3b82f6;
+}
+
+.login-brand p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.login-heading {
+    margin-bottom: 25px;
+}
+
+.login-heading h4 {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.login-heading p {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+.form-control:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.btn-login {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn-login:hover {
+    background: #1d4ed8;
+    color: white;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #94a3b8;
+}
+
+/* NAVBAR */
+.navbar-wantlist {
+    background: #172554;
+    padding: 15px 0;
+}
+
+.navbar-wantlist .navbar-brand {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.navbar-wantlist .navbar-brand span {
+    color: #60a5fa;
+}
+
+/* DASHBOARD */
+.dashboard-container {
+    padding-top: 35px;
+    padding-bottom: 40px;
+}
+
+body:not(.user-dashboard):not(.pengawas-dashboard) .dashboard-heading {
+    margin-bottom: 25px;
+}
+
+body:not(.user-dashboard):not(.pengawas-dashboard) .dashboard-heading h3 {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+body:not(.user-dashboard):not(.pengawas-dashboard) .dashboard-heading p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+/* KARTU RINGKASAN */
+.dashboard-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    height: 100%;
+}
+
+.dashboard-card p {
+    color: #64748b;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.dashboard-card h3 {
+    color: #2563eb;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dashboard-card span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* KONTEN */
+.content-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.content-card h5 {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.content-card .table {
+    margin-bottom: 0;
+}
+
+.content-card thead th {
+    background: #f8fafc;
+    color: #475569;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.content-card tbody td {
+    color: #334155;
+    font-size: 14px;
+}
+
+/* =================================
+   DASHBOARD USER
+================================= */
+
+body.user-dashboard {
+    background: #f4f6fb;
+    margin: 0;
+}
+
+/* SIDEBAR */
+.user-dashboard .sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #172b4d;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.user-dashboard .sidebar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.user-dashboard .sidebar-brand span {
+    color: #55a6ff;
+}
+
+.user-dashboard .sidebar-label {
+    font-size: 11px;
+    color: #9eafc7;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0 0 12px 12px;
+}
+
+.user-dashboard .sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-dashboard .sidebar-menu a {
+    color: #d4deed;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.2s;
+}
+
+.user-dashboard .sidebar-menu a:hover {
+    background: #29466f;
+    color: white;
+}
+
+.user-dashboard .sidebar-menu a.active {
+    background: #345b8e;
+    color: white;
+    font-weight: 600;
+}
+
+.user-dashboard .sidebar-menu i {
+    font-size: 18px;
+}
+
+.user-dashboard .sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #3b506d;
+    padding-top: 18px;
+}
+
+.user-dashboard .user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.user-dashboard .user-avatar {
+    width: 38px;
+    height: 38px;
+    background: #345b8e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.user-dashboard .user-name {
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.user-dashboard .user-role {
+    font-size: 12px;
+    color: #aebdd2;
+}
+
+.user-dashboard .logout-link {
+    color: #ffb8b8 !important;
+}
+
+.user-dashboard .logout-link:hover {
+    background: #663d4b !important;
+}
+
+/* KONTEN UTAMA */
+.user-dashboard .main-content {
+    margin-left: 250px;
+    padding: 35px;
+    min-height: 100vh;
+}
+
+.user-dashboard .dashboard-heading {
+    margin-bottom: 28px;
+}
+
+.user-dashboard .dashboard-heading h3 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+.user-dashboard .dashboard-heading p {
+    color: #718096;
+}
+
+.user-dashboard .dashboard-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    height: 100%;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.user-dashboard .dashboard-card p {
+    color: #718096;
+    margin-bottom: 8px;
+}
+
+.user-dashboard .dashboard-card h3 {
+    color: #172b4d;
+    font-weight: 700;
+}
+
+.user-dashboard .dashboard-card span {
+    color: #9aa5b5;
+    font-size: 13px;
+}
+
+.user-dashboard .card-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.user-dashboard .icon-blue {
+    background: #e5efff;
+    color: #3478db;
+}
+
+.user-dashboard .icon-green {
+    background: #e2f7ed;
+    color: #1c9b60;
+}
+
+/* KONTEN DAN TABEL */
+.user-dashboard .content-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.user-dashboard .content-card h5 {
+    color: #172b4d;
+    font-weight: 700;
+}
+
+.user-dashboard .table thead th {
+    color: #718096;
+    font-size: 13px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+    .user-dashboard .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .user-dashboard .sidebar-brand {
+        margin-bottom: 20px;
+    }
+
+    .user-dashboard .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .user-dashboard .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .user-dashboard .main-content {
+        margin-left: 0;
+        padding: 22px 15px;
+    }
+
+    .user-dashboard .content-card {
+        padding: 16px;
+    }
+}
+
+
+/* =================================
+   DASHBOARD PENGAWAS
+================================= */
+
+body.pengawas-dashboard {
+    background: #f4f6fa;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* SIDEBAR */
+.pengawas-dashboard .sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #172b4d;
+    color: white;
+    padding: 25px 15px;
+    z-index: 1000;
+}
+
+.pengawas-dashboard .sidebar h4 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: bold;
+    color: white;
+}
+
+.pengawas-dashboard .sidebar a {
+    display: block;
+    color: #dce3ef;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 7px;
+    margin-bottom: 8px;
+}
+
+.pengawas-dashboard .sidebar a:hover,
+.pengawas-dashboard .sidebar a.active {
+    background-color: #344b70;
+    color: white;
+}
+
+.pengawas-dashboard .sidebar .logout-link {
+    color: #ffb8b8;
+}
+
+/* KONTEN */
+.pengawas-dashboard .content {
+    margin-left: 250px;
+    padding: 30px;
+}
+
+.pengawas-dashboard .dashboard-heading {
+    margin-bottom: 25px;
+}
+
+.pengawas-dashboard .dashboard-heading h3 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+/* KARTU RINGKASAN */
+.pengawas-dashboard .dashboard-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    height: 100%;
+}
+
+.pengawas-dashboard .dashboard-card p {
+    color: #6c757d;
+    margin-bottom: 8px;
+}
+
+.pengawas-dashboard .dashboard-card h3 {
+    font-weight: bold;
+    color: #172b4d;
+}
+
+.pengawas-dashboard .dashboard-card span {
+    font-size: 13px;
+    color: #888;
+}
+
+/* KONTEN DAN TABEL */
+.pengawas-dashboard .content-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.pengawas-dashboard .content-card h5 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .pengawas-dashboard .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .pengawas-dashboard .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+}
+/* HALAMAN WISHLIST PENGAWAS */
+
+body.pengawas-wishlist {
+    background-color: #f4f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.pengawas-wishlist .sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #172b4d;
+    color: white;
+    padding: 25px 15px;
+}
+
+.pengawas-wishlist .sidebar h4 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.pengawas-wishlist .sidebar a {
+    display: block;
+    color: #dce3ef;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 7px;
+    margin-bottom: 8px;
+}
+
+.pengawas-wishlist .sidebar a:hover,
+.pengawas-wishlist .sidebar a.active {
+    background-color: #344b70;
+    color: white;
+}
+
+.pengawas-wishlist .content {
+    margin-left: 250px;
+    padding: 30px;
+}
+
+.pengawas-wishlist .table-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 768px) {
+    .pengawas-wishlist .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .pengawas-wishlist .content {
+        margin-left: 0;
+    }
+}
+/* HALAMAN TABUNGAN PENGAWAS */
+
+body.pengawas-tabungan {
+    background-color: #f4f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.pengawas-tabungan .sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #172b4d;
+    color: white;
+    padding: 25px 15px;
+}
+
+.pengawas-tabungan .sidebar h4 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.pengawas-tabungan .sidebar a {
+    display: block;
+    color: #dce3ef;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 7px;
+    margin-bottom: 8px;
+}
+
+.pengawas-tabungan .sidebar a:hover,
+.pengawas-tabungan .sidebar a.active {
+    background-color: #344b70;
+    color: white;
+}
+
+.pengawas-tabungan .content {
+    margin-left: 250px;
+    padding: 30px;
+}
+
+.pengawas-tabungan .table-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.pengawas-tabungan .progress {
+    height: 10px;
+    min-width: 100px;
+}
+
+@media (max-width: 768px) {
+    .pengawas-tabungan .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .pengawas-tabungan .content {
+        margin-left: 0;
+    }
+}
+/* HALAMAN WISHLIST USER */
+
+body.user-wishlist {
+    background: #f4f6fb;
+    margin: 0;
+}
+
+.user-wishlist .sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #172b4d;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.user-wishlist .sidebar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.user-wishlist .sidebar-brand span {
+    color: #55a6ff;
+}
+
+.user-wishlist .sidebar-label {
+    font-size: 11px;
+    color: #9eafc7;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0 0 12px 12px;
+}
+
+.user-wishlist .sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-wishlist .sidebar-menu a {
+    color: #d4deed;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.2s;
+}
+
+.user-wishlist .sidebar-menu a:hover {
+    background: #29466f;
+    color: white;
+}
+
+.user-wishlist .sidebar-menu a.active {
+    background: #345b8e;
+    color: white;
+    font-weight: 600;
+}
+
+.user-wishlist .sidebar-menu i {
+    font-size: 18px;
+}
+
+.user-wishlist .sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #3b506d;
+    padding-top: 18px;
+}
+
+.user-wishlist .user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.user-wishlist .user-avatar {
+    width: 38px;
+    height: 38px;
+    background: #345b8e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.user-wishlist .user-name {
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.user-wishlist .user-role {
+    font-size: 12px;
+    color: #aebdd2;
+}
+
+.user-wishlist .logout-link {
+    color: #ffb8b8 !important;
+}
+
+.user-wishlist .logout-link:hover {
+    background: #663d4b !important;
+}
+
+.user-wishlist .main-content {
+    margin-left: 250px;
+    padding: 35px;
+    min-height: 100vh;
+}
+
+.user-wishlist .content-card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.user-wishlist .dashboard-heading h3 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+.user-wishlist .dashboard-heading p {
+    color: #718096;
+}
+
+.user-wishlist .komentar-pengawas {
+    background: #f0f5ff;
+}
+
+@media (max-width: 768px) {
+    .user-wishlist .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .user-wishlist .sidebar-brand {
+        margin-bottom: 20px;
+    }
+
+    .user-wishlist .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .user-wishlist .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .user-wishlist .main-content {
+        margin-left: 0;
+        padding: 22px 15px;
+    }
+
+    .user-wishlist .content-card {
+        padding: 18px;
+    }
+}
+
+/* HALAMAN TABUNGAN USER */
+body.user-tabungan {
+    background: #f4f6fb;
+    margin: 0;
+}
+
+.user-tabungan .sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #172b4d;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.user-tabungan .sidebar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.user-tabungan .sidebar-brand span {
+    color: #55a6ff;
+}
+
+.user-tabungan .sidebar-label {
+    font-size: 11px;
+    color: #9eafc7;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0 0 12px 12px;
+}
+
+.user-tabungan .sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-tabungan .sidebar-menu a {
+    color: #d4deed;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.2s;
+}
+
+.user-tabungan .sidebar-menu a:hover {
+    background: #29466f;
+    color: white;
+}
+
+.user-tabungan .sidebar-menu a.active {
+    background: #345b8e;
+    color: white;
+    font-weight: 600;
+}
+
+.user-tabungan .sidebar-menu i {
+    font-size: 18px;
+}
+
+.user-tabungan .sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #3b506d;
+    padding-top: 18px;
+}
+
+.user-tabungan .user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.user-tabungan .user-avatar {
+    width: 38px;
+    height: 38px;
+    background: #345b8e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.user-tabungan .user-name {
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.user-tabungan .user-role {
+    font-size: 12px;
+    color: #aebdd2;
+}
+
+.user-tabungan .logout-link {
+    color: #ffb8b8 !important;
+}
+
+.user-tabungan .logout-link:hover {
+    background: #663d4b !important;
+}
+
+.user-tabungan .main-content {
+    margin-left: 250px;
+    padding: 35px;
+    min-height: 100vh;
+}
+
+.user-tabungan .content-card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.user-tabungan .dashboard-heading h3 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+.user-tabungan .dashboard-heading p {
+    color: #718096;
+}
+
+.user-tabungan .progress {
+    height: 12px;
+}
+
+@media (max-width: 768px) {
+    .user-tabungan .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .user-tabungan .sidebar-brand {
+        margin-bottom: 20px;
+    }
+
+    .user-tabungan .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .user-tabungan .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .user-tabungan .main-content {
+        margin-left: 0;
+        padding: 22px 15px;
+    }
+
+    .user-tabungan .content-card {
+        padding: 18px;
+    }
+}
+
+/* HALAMAN TAMBAH WISHLIST USER */
+body.user-tambah-wishlist {
+    background: #f4f6fb;
+    margin: 0;
+}
+
+.user-tambah-wishlist .sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #172b4d;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.user-tambah-wishlist .sidebar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.user-tambah-wishlist .sidebar-brand span {
+    color: #55a6ff;
+}
+
+.user-tambah-wishlist .sidebar-label {
+    font-size: 11px;
+    color: #9eafc7;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0 0 12px 12px;
+}
+
+.user-tambah-wishlist .sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-tambah-wishlist .sidebar-menu a {
+    color: #d4deed;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.2s;
+}
+
+.user-tambah-wishlist .sidebar-menu a:hover {
+    background: #29466f;
+    color: white;
+}
+
+.user-tambah-wishlist .sidebar-menu a.active {
+    background: #345b8e;
+    color: white;
+    font-weight: 600;
+}
+
+.user-tambah-wishlist .sidebar-menu i {
+    font-size: 18px;
+}
+
+.user-tambah-wishlist .sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #3b506d;
+    padding-top: 18px;
+}
+
+.user-tambah-wishlist .user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.user-tambah-wishlist .user-avatar {
+    width: 38px;
+    height: 38px;
+    background: #345b8e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.user-tambah-wishlist .user-name {
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.user-tambah-wishlist .user-role {
+    font-size: 12px;
+    color: #aebdd2;
+}
+
+.user-tambah-wishlist .logout-link {
+    color: #ffb8b8 !important;
+}
+
+.user-tambah-wishlist .logout-link:hover {
+    background: #663d4b !important;
+}
+
+.user-tambah-wishlist .main-content {
+    margin-left: 250px;
+    padding: 35px;
+    min-height: 100vh;
+}
+
+.user-tambah-wishlist .content-card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+    max-width: 850px;
+}
+
+.user-tambah-wishlist .dashboard-heading h3 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+.user-tambah-wishlist .dashboard-heading p {
+    color: #718096;
+}
+
+@media (max-width: 768px) {
+    .user-tambah-wishlist .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .user-tambah-wishlist .sidebar-brand {
+        margin-bottom: 20px;
+    }
+
+    .user-tambah-wishlist .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .user-tambah-wishlist .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .user-tambah-wishlist .main-content {
+        margin-left: 0;
+        padding: 22px 15px;
+    }
+
+    .user-tambah-wishlist .content-card {
+        padding: 18px;
+    }
+}
+
+/* HALAMAN KOMENTAR PENGAWAS */
+body.pengawas-komentar {
+    background-color: #f4f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.pengawas-komentar .sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #172b4d;
+    color: white;
+    padding: 25px 15px;
+}
+
+.pengawas-komentar .sidebar h4 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.pengawas-komentar .sidebar a {
+    display: block;
+    color: #dce3ef;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 7px;
+    margin-bottom: 8px;
+}
+
+.pengawas-komentar .sidebar a:hover,
+.pengawas-komentar .sidebar a.active {
+    background-color: #344b70;
+    color: white;
+}
+
+.pengawas-komentar .content {
+    margin-left: 250px;
+    padding: 30px;
+}
+
+.pengawas-komentar .content-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.pengawas-komentar .comment-item {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.pengawas-komentar .comment-item:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 768px) {
+    .pengawas-komentar .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .pengawas-komentar .content {
+        margin-left: 0;
+    }
+}
